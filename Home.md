@@ -16,9 +16,9 @@ https://www.youtube.com/watch?v=Y7joZ67mC6o&list=PLQVvvaa0QuDcxG_Cajz1JyTH6eAvka
 Created two basics games, here is the link to the github:
 https://github.com/Pranshu258/Renju/blob/master/game.py
 https://github.com/rhythmd/Renju/blob/master/game2.py
-
-
-
+### 20 May 2014:
+Created the design of the Board and the Marbles.
+*file:///C:/Users/abhishek/Desktop/grid.jpg
 
 NOTE: You can download this wiki as an rtf file from our GitHub repository by opening notes.rtf from this web link:
 *https://github.com/Pranshu258/Renju/blob/master/notes.rtf
