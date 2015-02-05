@@ -17,6 +17,3 @@ Created two basics games, here is the link to the github:
 https://github.com/Pranshu258/Renju/blob/master/game.py
 https://github.com/rhythmd/Renju/blob/master/game2.py
 ### 20 May 2014:
-
-NOTE: You can download this wiki as an rtf file from our GitHub repository by opening notes.rtf from this web link:
-*https://github.com/Pranshu258/Renju/blob/master/notes.rtf
